@@ -7,14 +7,14 @@ const projects = [
         desc: 'Developed a secure and efficient face recognition system for student login and attendance using Python and Machine Learning.',
         tags: ['Python'],
         link: '#',
-        github: '#'
+        github: 'https://github.com/CodeByMaha/FaceRecognitionSystem.git'
     },
     {
         title: 'Coin Toss Web App',
         desc: 'Built a responsive coin toss simulator using HTML, CSS, Tailwind CSS, and JavaScript. The app uses JavaScript logic to display random outcomes (Heads or Tails) with smooth visual animations. This project improved my skills in front-end design using Tailwind CSS.',
         tags: ['HTML', 'CSS', 'Tailwind CSS', 'JavaScript'],
         link: '#',
-        github: '#'
+        github: 'https://github.com/CodeByMaha/FaceRecognitionSystem.git'
     }
 ];
 

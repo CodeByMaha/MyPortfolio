@@ -5,6 +5,7 @@ import About from './components/About';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Footer from './components/Footer';
+import Education from './components/Education';
 
 function App() {
   // Intersection Observer for scroll animations
@@ -28,6 +29,7 @@ function App() {
       <Navbar />
       <Hero />
       <About />
+      <Education/>
       <Skills />
       <Projects />
       <Footer />

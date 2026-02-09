@@ -1,0 +1,32 @@
+
+
+.paremt-dev{
+    width: 100%;
+    padding: 5%;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+}
+.EduDivs{
+    border: 2px solid white;
+    margin: 2%;
+    padding: 2% ;
+    border-radius: 5%;
+}
+.div1{
+    font-size: 1.5rem;
+}
+.div2{
+    font-size: 1rem;
+}
+.div3{
+    
+}
+.div4{
+    
+}
+
+
+
+
+
